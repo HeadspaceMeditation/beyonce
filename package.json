@@ -10,7 +10,7 @@
     "./src"
   ],
   "dependencies": {
-    "@ginger.io/jay-z": "0.0.16",
+    "@ginger.io/jay-z": "npm:@headspacemeditation/jay-z@0.0.16",
     "aws-sdk": "^2.853.0",
     "aws-xray-sdk": "^3.2.0",
     "fast-json-stable-stringify": "^2.1.0",
@@ -36,9 +36,18 @@
   "scripts": {
     "build": "tsc",
     "prepare": "npm run build",
-    "test": "jest --runInBand"
+    "test": "jest --runInBand && yarn test:scripts",
+    "publish:github": "node scripts/publish-github-packages.cjs",
+    "test:scripts": "node --test scripts/"
   },
   "author": "Ginger",
   "license": "Apache 2.0",
-  "packageManager": "yarn@3.6.4"
+  "packageManager": "yarn@3.6.4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HeadspaceMeditation/beyonce.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  }
 }

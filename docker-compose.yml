@@ -11,5 +11,6 @@ services:
       - dynamodb
     environment:
       - CI=${CI}
+      - GITHUB_TOKEN=${GITHUB_TOKEN}
     volumes:
       - .:/usr/app

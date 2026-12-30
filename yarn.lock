@@ -375,7 +375,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@ginger.io/beyonce@workspace:."
   dependencies:
-    "@ginger.io/jay-z": 0.0.16
+    "@ginger.io/jay-z": "npm:@headspacemeditation/jay-z@0.0.16"
     "@shelf/jest-dynamodb": ^1.7.0
     "@types/jest": ^25.1.4
     "@types/js-yaml": ^3.12.2
@@ -400,15 +400,15 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@ginger.io/jay-z@npm:0.0.16":
+"@ginger.io/jay-z@npm:@headspacemeditation/jay-z@0.0.16":
   version: 0.0.16
-  resolution: "@ginger.io/jay-z@npm:0.0.16"
+  resolution: "@headspacemeditation/jay-z@npm:0.0.16::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40headspacemeditation%2Fjay-z%2F0.0.16%2F7559958d6de5f8fe54a01b8397f7606569a67930"
   dependencies:
     aws-sdk: ^2.853.0
     fast-json-stable-stringify: ^2.1.0
     js-yaml: ^3.13.1
     libsodium-wrappers: ^0.7.6
-  checksum: 3adc72953404f2bd9c11bc1cac0d445c5be99caffd4aba38bc9ca1ac15ade3d86eb13967498a5a18b7340ae53aa70d7c462b569a9b4390a68b257a94f312249f
+  checksum: 65a4174ffdac7d945cde30849c9f3b3b2a001fc482a440d9dfe9abede6f0e9c9dceacc841973575f308de84e4973a6154eb5ef0eb4af3f9f9c68fd807b176861
   languageName: node
   linkType: hard
 
