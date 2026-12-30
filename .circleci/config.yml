@@ -9,7 +9,8 @@ executors:
 workflows:
   build:
     jobs:
-      - build
+      - build:
+          context: github-rw
 
 jobs:
   build:

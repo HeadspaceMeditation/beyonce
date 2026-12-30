@@ -19,7 +19,13 @@ Beyonce's features include:
 
 ### 1. Install
 
-First install beyonce - `npm install @ginger.io/beyonce`
+First install beyonce - `npm install @ginger.io/beyonce@npm:@headspacemeditation/beyonce` (published to GitHub Packages; imports stay `@ginger.io/beyonce`).
+Add to `.npmrc` (or the `headspacemeditation` scope in `.yarnrc.yml`), with a `GITHUB_TOKEN` that has `read:packages`:
+
+```
+@headspacemeditation:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
 
 ### 2. Define your models
 
@@ -482,3 +488,16 @@ const beyonce = new Beyonce(
   { xRayTracingEnabled: true }
 )
 ```
+
+## Publishing
+
+Releases go to GitHub Packages as `@headspacemeditation/beyonce`; the source package name stays `@ginger.io/beyonce`.
+Bump `version` in `package.json`, then run:
+
+```sh
+GITHUB_TOKEN=<token with write:packages> yarn publish:github   # add --dry-run to check first
+```
+
+`scripts/publish-github-packages.cjs` builds, rewrites the published `package.json` (renames it and turns
+`@ginger.io/*` dependencies into `npm:@headspacemeditation/*` aliases), publishes, then restores `package.json`.
+Do not run `npm publish` / `yarn npm publish` directly.
